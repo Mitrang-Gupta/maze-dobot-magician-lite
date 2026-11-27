@@ -4,6 +4,12 @@ AI-orchestrated autonomous maze navigation using a Dobot Magician Lite robot arm
 
 ---
 
+## Demo
+
+[demo_video.mp4](demo_video.mp4)
+
+---
+
 ## Overview
 
 The system captures a physical maze via camera, detects colored markers (red/green circles) as start/end points, computes an optimal path using center-biased A* with progressive fallback algorithms, and physically traces the solution using a Dobot Magician Lite arm. A Groq LLM (LLaMA 3.3 70B) acts as an orchestrator throughout the pipeline — analyzing detection quality, validating solutions, predicting execution time, and diagnosing failures.

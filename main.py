@@ -13,7 +13,7 @@ from directions import MazeSolver
 # ==========================================
 # Configuration
 # ==========================================
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "your_api_key"
 MAZE_IMAGE_PATH = "/home/mdg/Documents/RS1/midsem2/rectified_maze.jpg"
 SOLVED_IMAGE_PATH = "/home/mdg/Documents/RS1/midsem2/maze_solved.png"
 TRANSFORM_PATH = "/home/mdg/Documents/RS1/midsem2/transform_data.json"
